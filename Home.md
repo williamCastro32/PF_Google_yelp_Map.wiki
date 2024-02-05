@@ -4,7 +4,7 @@
 
 
 # **Nuestro Cliente**
-
+<p align="center">
 <img src="https://www.sgambatis.com/images/logo.png"  height="200">
 
 Sgambati's Pizza es una empresa familiar y de gestión familiar. Nuestra historia se desarrolló a más de 1.000 millas de distancia, en una pintoresca ciudad de Wisconsin, cuando Raymond Sgambati no pudo encontrar un solo lugar que sirviera pizza por porción y, para su sorpresa, un "pastel" era algo que se servía con helado encima. Sabía lo que la ciudad del medio oeste necesitaba tan desesperadamente y construyó su máximo sueño: "Sgambatis New York Pizza". Sgambati pasó meses perfeccionando recetas que le fueron transmitidas y creando las suyas propias. Después de 13 años de éxito y de cientos de pizzas elaboradas, Sgambati supo que era hora de volver a casa.
